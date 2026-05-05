@@ -1,0 +1,2 @@
+AMAÇ
+Siteyi tamamen indirmek
